@@ -3,8 +3,8 @@
   "short_name": "JAR-STAL",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#f4f2ee",
-  "theme_color": "#121412",
+  "background_color": "#f6f3ee",
+  "theme_color": "#1b1916",
   "lang": "pl",
   "icons": [
     {
