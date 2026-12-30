@@ -1,0 +1,16 @@
+{
+  "name": "JAR-STAL — domki drewniane",
+  "short_name": "JAR-STAL",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f4f2ee",
+  "theme_color": "#121412",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
